@@ -2,7 +2,8 @@
 RAG concepts and Building RAG from scratch 
 
 
-https://shiftasia.com/community/content/images/2025/06/rag-la-gi.jpg
+<img width="716" height="366" alt="image" src="https://github.com/user-attachments/assets/460e1265-47a1-4293-84e0-1ddcee9dd54d" />
+
 
 What is RAG?
 
